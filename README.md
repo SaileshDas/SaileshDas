@@ -31,13 +31,13 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🐦 REPCODE</h3>
-      <p>A project-memory system for capturing technical decisions and querying project knowledge with AI.</p>
-      <p><b>Stack:</b> Next.js · TypeScript · Tailwind · Groq · Membrain</p>
-      <a href="https://github.com/Vatsalya1111/repcode">
+      <h3>📐 Viskora</h3>
+      <p>An Adaptive AI Tutor that Diagnoses Misconceptions in Engineering Mathematics.</p>
+      <p><b>Stack:</b> React.js · Vite · Tailwind · Gemini API · Supabase(PostgreSQL)</p>
+      <a href="https://github.com/Vatsalya1111/Viskora.git">
         <img src="https://img.shields.io/badge/-Repository-2563EB?style=for-the-badge&logo=github&logoColor=white" />
       </a>
-      <a href="https://repcode-five.vercel.app/">
+      <a href="https://viskora.vercel.app/">
         <img src="https://img.shields.io/badge/-Live%20Demo-000000?style=for-the-badge&logo=vercel&logoColor=white" />
       </a>
     </td>
